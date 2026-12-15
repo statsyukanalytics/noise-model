@@ -21,3 +21,14 @@ python -m synthcam --csv data/processed_ppt.csv --row 30 --camera 0 -70 40 --out
 ```
 
 `data/` isn't tracked: put `processed_ppt.csv` there or pass `--csv`.
+
+## Demo app (local only)
+
+Pick any goal from 2023-24 to 2025-26, click the rink to place the camera (off the ice) or its aim point, set its height and zoom, and see what it films next to the top-down rink. ▶ Play runs the clip with the camera following the puck.
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/streamlit run app.py
+```
+
+The first run converts `processed_ppt.csv` (from `data/`, or `../motion_model/data/`) into `data/cache/` (about 3 minutes, once) so each goal loads instantly.

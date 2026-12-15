@@ -55,8 +55,11 @@ def draw_image(view: CameraView, ax=None, boxes=None, title: str | None = None):
     return ax
 
 
-def draw_rink(view: CameraView, ax=None, title: str | None = None):
-    """Top-down rink with the players, the camera and the patch of ice it sees."""
+def draw_rink(view: CameraView, ax=None, title: str | None = None, extent=None):
+    """Top-down rink with the players, the camera and the patch of ice it sees.
+
+    extent: (xmin, xmax, ymin, ymax) in rink feet to show; default fits the rink and the camera.
+    """
     ax = ax or plt.gca()
     cam = view.camera
     for kind, pts in rink.markings():
@@ -76,12 +79,15 @@ def draw_rink(view: CameraView, ax=None, title: str | None = None):
     ax.plot([cx, cam.target[0]], [cy, cam.target[1]], ":", color="#9467bd")
     ax.plot(*cam.target, "x", color="#9467bd")
 
-    xs = [-rink.HALF_LENGTH, rink.HALF_LENGTH, cx]
-    ys = [-rink.HALF_WIDTH, rink.HALF_WIDTH, cy]
-    ax.set_xlim(min(xs) - 10, max(xs) + 10)
-    ax.set_ylim(min(ys) - 10, max(ys) + 10)
+    if extent is None:
+        xs = [-rink.HALF_LENGTH, rink.HALF_LENGTH, cx]
+        ys = [-rink.HALF_WIDTH, rink.HALF_WIDTH, cy]
+        extent = (min(xs) - 10, max(xs) + 10, min(ys) - 10, max(ys) + 10)
+    ax.set_xlim(extent[0], extent[1])
+    ax.set_ylim(extent[2], extent[3])
     ax.set_aspect("equal")
-    ax.set_title(title or "rink (shaded: what the camera sees)")
+    if title != "":
+        ax.set_title(title or "rink (shaded: what the camera sees)")
     return ax
 
 
