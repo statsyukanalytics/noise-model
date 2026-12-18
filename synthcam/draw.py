@@ -17,12 +17,18 @@ def team_colours(view: CameraView) -> dict[str, str]:
     return {t: TEAM_COLOURS[i % len(TEAM_COLOURS)] for i, t in enumerate(teams)}
 
 
-def draw_image(view: CameraView, ax=None, boxes=None, title: str | None = None):
-    """What the camera sees. `boxes` overrides view.boxes, e.g. to show noisy boxes from a later step."""
+def draw_image(view: CameraView, ax=None, boxes=None, foot_px=None, title: str | None = None):
+    """What the camera sees.
+
+    `boxes` and `foot_px` override the clean ones, e.g. with noisy ones; the clean box is then drawn
+    underneath as a thin grey outline for comparison.
+    """
     ax = ax or plt.gca()
     cam = view.camera
     w, h = cam.image_size
+    noisy = boxes is not None
     boxes = view.boxes if boxes is None else boxes
+    foot_px = view.foot_px if foot_px is None else foot_px
     ax.add_patch(Rectangle((0, 0), w, h, color="#eef3f7", zorder=0))
     for kind, pts in rink.markings():
         for seg in cam.project_polyline(pts):
@@ -35,13 +41,15 @@ def draw_image(view: CameraView, ax=None, boxes=None, title: str | None = None):
             continue
         p, (x1, y1, x2, y2) = view.players[i], boxes[i]
         c = colours[p.team]
+        if noisy:
+            cx1, cy1, cx2, cy2 = view.boxes[i]
+            ax.add_patch(Rectangle((cx1, cy1), cx2 - cx1, cy2 - cy1, fill=False, edgecolor="#777777",
+                                   lw=0.8, zorder=2.5))
         ax.add_patch(Rectangle((x1, y1), x2 - x1, y2 - y1, facecolor=c, alpha=0.25, zorder=2))
         ax.add_patch(Rectangle((x1, y1), x2 - x1, y2 - y1, fill=False, edgecolor=c, lw=1.5, zorder=3,
                                linestyle="--" if view.occluded_frac[i] > 0.3 else "-"))
-        ax.plot(*view.foot_px[i], "o", color=c, ms=3, zorder=4)
+        ax.plot(*foot_px[i], "o", color=c, ms=3, zorder=4)
         label = f"{p.sweater:.0f}" if p.sweater == p.sweater else p.position
-        if view.occluded_frac[i] > 0:
-            label += f"\n{view.occluded_frac[i]:.0%} hid"
         ax.text(x1, y1, label, fontsize=7, color=c, va="bottom", zorder=5, clip_on=True)
     if view.puck_px is not None and cam.in_image(view.puck_px):
         ax.plot(*view.puck_px, "ko", ms=4, zorder=6)
@@ -75,7 +83,6 @@ def draw_rink(view: CameraView, ax=None, title: str | None = None, extent=None):
         ax.plot(*view.frame.puck, "ko", ms=4)
     cx, cy, cz = cam.position
     ax.plot(cx, cy, "s", color="#9467bd", ms=9)
-    ax.annotate(f"camera z={cz:.0f} ft", (cx, cy), textcoords="offset points", xytext=(6, -12), fontsize=8)
     ax.plot([cx, cam.target[0]], [cy, cam.target[1]], ":", color="#9467bd")
     ax.plot(*cam.target, "x", color="#9467bd")
 
