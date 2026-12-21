@@ -1,0 +1,74 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.17.2"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "60a4dda4faccda2c2558e9103c61c9ef",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DoSQ",
+      "code_hash": "9af833001c23d22145c88aa5fe65bcda",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='DoSQ-0' random-id='9b3df276-c435-0601-e3ca-63ba30f499e5'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:16078,&#92;&quot;shot_id&#92;&quot;:&#92;&quot;2025020341_67&#92;&quot;,&#92;&quot;game_id&#92;&quot;:2025020341,&#92;&quot;ev_id&#92;&quot;:67,&#92;&quot;season&#92;&quot;:20252026,&#92;&quot;season_type&#92;&quot;:2,&#92;&quot;period&#92;&quot;:1.0,&#92;&quot;seconds&#92;&quot;:66.0,&#92;&quot;xG&#92;&quot;:0.1567907035,&#92;&quot;scoring_team&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;home&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;away&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;n_frames&#92;&quot;:99},{&#92;&quot;&#92;&quot;:16079,&#92;&quot;shot_id&#92;&quot;:&#92;&quot;2025020341_97&#92;&quot;,&#92;&quot;game_id&#92;&quot;:2025020341,&#92;&quot;ev_id&#92;&quot;:97,&#92;&quot;season&#92;&quot;:20252026,&#92;&quot;season_type&#92;&quot;:2,&#92;&quot;period&#92;&quot;:1.0,&#92;&quot;seconds&#92;&quot;:173.0,&#92;&quot;xG&#92;&quot;:0.081157051,&#92;&quot;scoring_team&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;home&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;away&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;n_frames&#92;&quot;:100},{&#92;&quot;&#92;&quot;:16080,&#92;&quot;shot_id&#92;&quot;:&#92;&quot;2025020341_127&#92;&quot;,&#92;&quot;game_id&#92;&quot;:2025020341,&#92;&quot;ev_id&#92;&quot;:127,&#92;&quot;season&#92;&quot;:20252026,&#92;&quot;season_type&#92;&quot;:2,&#92;&quot;period&#92;&quot;:1.0,&#92;&quot;seconds&#92;&quot;:321.0,&#92;&quot;xG&#92;&quot;:0.1059469134,&#92;&quot;scoring_team&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;home&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;away&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;n_frames&#92;&quot;:99},{&#92;&quot;&#92;&quot;:16081,&#92;&quot;shot_id&#92;&quot;:&#92;&quot;2025020341_261&#92;&quot;,&#92;&quot;game_id&#92;&quot;:2025020341,&#92;&quot;ev_id&#92;&quot;:261,&#92;&quot;season&#92;&quot;:20252026,&#92;&quot;season_type&#92;&quot;:2,&#92;&quot;period&#92;&quot;:1.0,&#92;&quot;seconds&#92;&quot;:696.0,&#92;&quot;xG&#92;&quot;:0.13265194,&#92;&quot;scoring_team&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;home&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;away&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;n_frames&#92;&quot;:23},{&#92;&quot;&#92;&quot;:16082,&#92;&quot;shot_id&#92;&quot;:&#92;&quot;2025020341_393&#92;&quot;,&#92;&quot;game_id&#92;&quot;:2025020341,&#92;&quot;ev_id&#92;&quot;:393,&#92;&quot;season&#92;&quot;:20252026,&#92;&quot;season_type&#92;&quot;:2,&#92;&quot;period&#92;&quot;:1.0,&#92;&quot;seconds&#92;&quot;:1099.0,&#92;&quot;xG&#92;&quot;:0.2245256752,&#92;&quot;scoring_team&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;home&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;away&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;n_frames&#92;&quot;:78},{&#92;&quot;&#92;&quot;:16083,&#92;&quot;shot_id&#92;&quot;:&#92;&quot;2025020341_500&#92;&quot;,&#92;&quot;game_id&#92;&quot;:2025020341,&#92;&quot;ev_id&#92;&quot;:500,&#92;&quot;season&#92;&quot;:20252026,&#92;&quot;season_type&#92;&quot;:2,&#92;&quot;period&#92;&quot;:2.0,&#92;&quot;seconds&#92;&quot;:326.0,&#92;&quot;xG&#92;&quot;:0.0164328478,&#92;&quot;scoring_team&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;home&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;away&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;n_frames&#92;&quot;:33},{&#92;&quot;&#92;&quot;:16084,&#92;&quot;shot_id&#92;&quot;:&#92;&quot;2025020341_859&#92;&quot;,&#92;&quot;game_id&#92;&quot;:2025020341,&#92;&quot;ev_id&#92;&quot;:859,&#92;&quot;season&#92;&quot;:20252026,&#92;&quot;season_type&#92;&quot;:2,&#92;&quot;period&#92;&quot;:3.0,&#92;&quot;seconds&#92;&quot;:324.0,&#92;&quot;xG&#92;&quot;:0.0627035499,&#92;&quot;scoring_team&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;home&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;away&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;n_frames&#92;&quot;:46},{&#92;&quot;&#92;&quot;:16085,&#92;&quot;shot_id&#92;&quot;:&#92;&quot;2025020341_1005&#92;&quot;,&#92;&quot;game_id&#92;&quot;:2025020341,&#92;&quot;ev_id&#92;&quot;:1005,&#92;&quot;season&#92;&quot;:20252026,&#92;&quot;season_type&#92;&quot;:2,&#92;&quot;period&#92;&quot;:3.0,&#92;&quot;seconds&#92;&quot;:951.0,&#92;&quot;xG&#92;&quot;:0.1485451162,&#92;&quot;scoring_team&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;home&#92;&quot;:&#92;&quot;WSH&#92;&quot;,&#92;&quot;away&#92;&quot;:&#92;&quot;TBL&#92;&quot;,&#92;&quot;n_frames&#92;&quot;:107}]&quot;' data-total-rows='8' data-total-columns='12' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;shot_id&quot;,[&quot;string&quot;,&quot;string&quot;]],[&quot;game_id&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;ev_id&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;season&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;season_type&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;period&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;seconds&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;xG&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;scoring_team&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;home&quot;,[&quot;string&quot;,&quot;string&quot;]],[&quot;away&quot;,[&quot;string&quot;,&quot;string&quot;]],[&quot;n_frames&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DNaY",
+      "code_hash": "a32ddc7ebfe5766a76b9d8c6b23c2115",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().",
+          "traceback": []
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">&quot;/var/folders/7y/fwm3j5vs3p72s234bsqbz8sw0000gp/T/marimo_84100/__marimo__cell_DNaY_.py&quot;</span>, line <span class=\"m\">4</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">frames</span> <span class=\"o\">=</span> <span class=\"n\">Frame</span><span class=\"o\">.</span><span class=\"n\">from_row</span><span class=\"p\">(</span><span class=\"n\">frames</span><span class=\"p\">)</span>\n  File <span class=\"nb\">&quot;/Users/K-Dog/Desktop/Statsyuk/noise-model/synthcam/scene.py&quot;</span>, line <span class=\"m\">40</span>, in <span class=\"n\">from_row</span>\n<span class=\"w\">    </span><span class=\"k\">if</span> <span class=\"n\">pd</span><span class=\"o\">.</span><span class=\"n\">isna</span><span class=\"p\">(</span><span class=\"n\">row</span><span class=\"o\">.</span><span class=\"n\">get</span><span class=\"p\">(</span><span class=\"sa\">f</span><span class=\"s2\">&quot;</span><span class=\"si\">{</span><span class=\"n\">s</span><span class=\"si\">}</span><span class=\"s2\">_id&quot;</span><span class=\"p\">))</span> <span class=\"ow\">or</span> <span class=\"n\">pd</span><span class=\"o\">.</span><span class=\"n\">isna</span><span class=\"p\">(</span><span class=\"n\">x</span><span class=\"p\">)</span> <span class=\"ow\">or</span> <span class=\"n\">pd</span><span class=\"o\">.</span><span class=\"n\">isna</span><span class=\"p\">(</span><span class=\"n\">y</span><span class=\"p\">):</span>\n  File <span class=\"nb\">&quot;/Users/K-Dog/opt/anaconda3/lib/python3.9/site-packages/pandas/core/generic.py&quot;</span>, line <span class=\"m\">1527</span>, in <span class=\"n\">__nonzero__</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"ne\">ValueError</span><span class=\"p\">(</span>\n<span class=\"gr\">ValueError</span>: <span class=\"n\">The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
+    },
+    {
+      "id": "rlBG",
+      "code_hash": "7ae48b5b5ce12c05311b6d6c64e4956e",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "An ancestor raised an exception (ValueError): ",
+          "traceback": []
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">&quot;/var/folders/7y/fwm3j5vs3p72s234bsqbz8sw0000gp/T/marimo_84100/__marimo__cell_rlBG_.py&quot;</span>, line <span class=\"m\">2</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">clip</span> <span class=\"o\">=</span> <span class=\"n\">film_clip</span><span class=\"p\">(</span><span class=\"n\">frames</span><span class=\"p\">,</span> <span class=\"n\">cam</span><span class=\"p\">,</span><span class=\"n\">follow_puck</span><span class=\"o\">=</span><span class=\"kc\">True</span><span class=\"p\">)</span>\n  File <span class=\"nb\">&quot;/Users/K-Dog/Desktop/Statsyuk/noise-model/synthcam/noise.py&quot;</span>, line <span class=\"m\">48</span>, in <span class=\"n\">film_clip</span>\n<span class=\"w\">    </span><span class=\"n\">views</span> <span class=\"o\">=</span> <span class=\"p\">[</span><span class=\"n\">film</span><span class=\"p\">(</span><span class=\"n\">f</span><span class=\"p\">,</span> <span class=\"n\">camera</span><span class=\"p\">(</span><span class=\"n\">f</span><span class=\"p\">),</span> <span class=\"n\">body</span><span class=\"p\">)</span> <span class=\"k\">for</span> <span class=\"n\">f</span> <span class=\"ow\">in</span> <span class=\"n\">frames</span><span class=\"p\">]</span>\n  File <span class=\"nb\">&quot;/Users/K-Dog/Desktop/Statsyuk/noise-model/synthcam/noise.py&quot;</span>, line <span class=\"m\">48</span>, in <span class=\"n\">&lt;listcomp&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">views</span> <span class=\"o\">=</span> <span class=\"p\">[</span><span class=\"n\">film</span><span class=\"p\">(</span><span class=\"n\">f</span><span class=\"p\">,</span> <span class=\"n\">camera</span><span class=\"p\">(</span><span class=\"n\">f</span><span class=\"p\">),</span> <span class=\"n\">body</span><span class=\"p\">)</span> <span class=\"k\">for</span> <span class=\"n\">f</span> <span class=\"ow\">in</span> <span class=\"n\">frames</span><span class=\"p\">]</span>\n  File <span class=\"nb\">&quot;/Users/K-Dog/Desktop/Statsyuk/noise-model/synthcam/noise.py&quot;</span>, line <span class=\"m\">46</span>, in <span class=\"n\">camera</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cam</span><span class=\"o\">.</span><span class=\"n\">with_target</span><span class=\"p\">(</span><span class=\"n\">f</span><span class=\"o\">.</span><span class=\"n\">puck</span><span class=\"p\">)</span> <span class=\"k\">if</span> <span class=\"n\">follow_puck</span> <span class=\"ow\">and</span> <span class=\"n\">f</span><span class=\"o\">.</span><span class=\"n\">puck</span> <span class=\"ow\">is</span> <span class=\"ow\">not</span> <span class=\"kc\">None</span> <span class=\"k\">else</span> <span class=\"n\">cam</span>\n<span class=\"gr\">AttributeError</span>: <span class=\"n\">&#39;str&#39; object has no attribute &#39;puck&#39;</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
+    }
+  ]
+}
