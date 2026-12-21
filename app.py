@@ -75,12 +75,7 @@ def filmed(game_id: int, ev_id: int, cam: tuple, aim: tuple, follow: bool):
     """The whole clip through the camera. cam = (x, y, z, hfov); aim is used when not following the puck."""
     frames = [Frame.from_row(r) for _, r in clip(game_id, ev_id).iterrows()]
     x, y, z, hfov = cam
-
-    def camera(f: Frame) -> Camera:
-        target = f.puck if (follow and f.puck is not None) else aim
-        return Camera((x, y, z), target, (1920, 1080), hfov)
-
-    return film_clip(frames, camera)
+    return film_clip(frames, Camera((x, y, z), aim, (1920, 1080), hfov), follow_puck=follow)
 
 
 @st.cache_data(max_entries=8, show_spinner=False)
