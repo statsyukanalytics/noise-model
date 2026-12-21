@@ -52,6 +52,11 @@ class Frame:
         puck = None if pd.isna(px) or pd.isna(py) else (float(px), float(py))
         return cls(str(row.get("shot_id", "")), int(row.get("time_stamp", 0)), tuple(players), puck)
 
+    @classmethod
+    def from_df(cls, df: pd.DataFrame) -> list["Frame"]:
+        """One Frame per row of df, in row order (e.g. every row of one clip)."""
+        return [cls.from_row(r) for _, r in df.iterrows()]
+
     def xy(self) -> np.ndarray:
         return np.array([[p.x, p.y] for p in self.players], float).reshape(-1, 2)
 
