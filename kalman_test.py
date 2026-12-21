@@ -29,7 +29,7 @@ def _(Frame, game, pd):
     ev_id = 393
     frames = pd.read_parquet("data/cache/frames.parquet")
     frames = frames[(frames["game_id"]==game) & (frames["ev_id"]==ev_id)]
-    frames = [Frame.from_row(r) for _, r in frames.iterrows()]
+    frames = Frame.from_df(frames)
     return (frames,)
 
 
