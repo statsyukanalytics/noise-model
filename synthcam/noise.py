@@ -36,9 +36,16 @@ class ClipView:
         return np.stack([v.camera.pixel_to_ice(foot_px[t]) for t, v in enumerate(self.views)])
 
 
-def film_clip(frames: list[Frame], cameras, body: Body = Body()) -> ClipView:
-    """Film every frame. `cameras` is one Camera for all frames, or a function frame -> Camera (e.g. to follow the puck)."""
-    views = [film(f, cameras(f) if callable(cameras) else cameras, body) for f in frames]
+def film_clip(frames: list[Frame], cameras, body: Body = Body(), follow_puck: bool = False) -> ClipView:
+    """Film every frame. `cameras` is one Camera for all frames, or a function frame -> Camera.
+
+    With follow_puck, each frame's camera is re-aimed at that frame's puck; where a frame has no puck it keeps its own target.
+    """
+    def camera(f: Frame) -> Camera:
+        cam = cameras(f) if callable(cameras) else cameras
+        return cam.with_target(f.puck) if follow_puck and f.puck is not None else cam
+
+    views = [film(f, camera(f), body) for f in frames]
     slots = sorted({p.slot for v in views for p in v.players})
     col = {s: i for i, s in enumerate(slots)}
     T, P = len(views), len(slots)
